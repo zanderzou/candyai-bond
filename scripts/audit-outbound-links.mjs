@@ -27,7 +27,7 @@ for (const [slug, expectedHosts] of sources) {
 
 const home = read();
 assert.match(home, /<title>Candy AI<\/title>/, "homepage title must match the exact domain keyword");
-assert.ok(home.includes('<a href="https://spicy-box.com/?utm_ref=6cc1a8f534d264bd" rel="noopener" target="_blank">Official Candy AI '), "reviewed footer product-navigation destination missing");
+assert.ok(home.includes('<a href="https://lustseed.com/" rel="noopener" target="_blank">Official Candy AI '), "reviewed footer product-navigation destination missing");
 const privacy = read("privacy");
 assert.ok(privacy.includes("Google's Privacy Policy"), "Google privacy reference text missing");
 assert.doesNotMatch(privacy, /href="https:\/\/policies\.google\.com\/privacy"/, "Google privacy source link remains");
