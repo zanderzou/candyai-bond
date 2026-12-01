@@ -320,6 +320,31 @@
           "https://everai.zendesk.com/hc/en-us/articles/58794466753177-Why-am-I-getting-download-permission-pop-ups"
         ]
       ]
+    },
+    {
+      "order": 13,
+      "slug": "candy-ai-mute-site-versus-notification",
+      "title": "Mute Candy AI Without Silencing Every Other App",
+      "readerQuestion": "Mute Candy AI Without Silencing Every Other App",
+      "releaseAt": "2027-01-07T16:17:12.000Z",
+      "notBefore": "2027-01-07T16:17:12.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-01",
+      "reviewedSha256": "6b253eff8a87402f96bc48aeff0c0ae994ac8b4662ec3cef4921273b2b528142",
+      "wordCount": 234,
+      "editorialIntent": "Identify whether a sound comes from page playback or a notification, then choose the narrowest available control.",
+      "sources": [
+        [
+          "everai.zendesk.com — 59629838229401 Can I turn off Candy ai sounds only",
+          "https://everai.zendesk.com/hc/en-us/articles/59629838229401-Can-I-turn-off-Candy-ai-sounds-only"
+        ],
+        [
+          "support.google.com — 114662",
+          "https://support.google.com/chrome/answer/114662?hl=en"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

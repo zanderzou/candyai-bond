@@ -596,6 +596,58 @@
       ],
       "observations": [],
       "certificateDigest": "d8b81a78eec7b38442c16f6a109c0996defdfd108b95ed61685861d2c2c02161"
+    },
+    "candy-ai-mute-site-versus-notification": {
+      "schemaVersion": 1,
+      "domain": "candyai.bond",
+      "slug": "candy-ai-mute-site-versus-notification",
+      "order": 13,
+      "releaseAt": "2027-01-07T16:17:12.000Z",
+      "activationAt": "2027-01-07T16:17:12.000Z",
+      "contentSha256": "6b253eff8a87402f96bc48aeff0c0ae994ac8b4662ec3cef4921273b2b528142",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-01T09:41:09.277Z",
+      "factsCheckedAt": "2026-12-01T09:41:09.277Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed original source-supported guidance and expressly illustrative examples."
+      },
+      "officialSources": [
+        {
+          "name": "everai.zendesk.com — 59629838229401 Can I turn off Candy ai sounds only",
+          "url": "https://everai.zendesk.com/hc/en-us/articles/59629838229401-Can-I-turn-off-Candy-ai-sounds-only",
+          "checkedAt": "2026-12-01",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261201-weekly-guide/candy-ai-mute-site-versus-notification.json",
+              "sha256": "01416296847778b3447709632bef4cc59cb3fc6723a5ff98b99de79f04a84969"
+            }
+          ]
+        },
+        {
+          "name": "support.google.com — 114662",
+          "url": "https://support.google.com/chrome/answer/114662?hl=en",
+          "checkedAt": "2026-12-01",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261201-weekly-guide/candy-ai-mute-site-versus-notification.json",
+              "sha256": "01416296847778b3447709632bef4cc59cb3fc6723a5ff98b99de79f04a84969"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "3c951629ff434498b052f58a9efcc1e75168b1a702b0aa9492fc5595ec139fb6"
     }
   },
   "activationReceipts": {

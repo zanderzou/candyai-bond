@@ -1,0 +1,54 @@
+{
+  "domain": "candyai.bond",
+  "slug": "candy-ai-mute-site-versus-notification",
+  "order": 13,
+  "releaseAt": "2027-01-07T16:17:12.000Z",
+  "reviewedAt": "2026-12-01T09:41:09.277Z",
+  "contentSha256": "6b253eff8a87402f96bc48aeff0c0ae994ac8b4662ec3cef4921273b2b528142",
+  "readerTask": "Identify whether a sound comes from page playback or a notification, then choose the narrowest available control.",
+  "sources": [
+    {
+      "url": "https://everai.zendesk.com/hc/en-us/articles/59629838229401-Can-I-turn-off-Candy-ai-sounds-only",
+      "note": "Candy AI's help center states that there is no dedicated toggle to disable only platform sounds while keeping all other audio features separately active. It suggests browser mute, volume or notifications as applicable.",
+      "checkedAt": "2026-12-01",
+      "name": "everai.zendesk.com — 59629838229401 Can I turn off Candy ai sounds only"
+    },
+    {
+      "url": "https://support.google.com/chrome/answer/114662?hl=en",
+      "note": "Chrome Help documents sound and notifications among site permissions.",
+      "checkedAt": "2026-12-01",
+      "name": "support.google.com — 114662"
+    }
+  ],
+  "articleReview": {
+    "domain": "candyai.bond",
+    "slug": "candy-ai-mute-site-versus-notification",
+    "guideSha256": "e66bfa0fdea439c4d55a43134af86d34b0c30089041781e05ea605eec10ed1dc",
+    "scores": {
+      "intent": 5,
+      "facts": 4,
+      "value": 5,
+      "readability": 4
+    },
+    "notes": "Audio playback, browser site mute and notification controls are distinct. The draft limits browser labels and scope.",
+    "checkedAt": "2026-12-01T09:08:45.771Z",
+    "sourceUrls": [
+      "https://everai.zendesk.com/hc/en-us/articles/59629838229401-Can-I-turn-off-Candy-ai-sounds-only",
+      "https://support.google.com/chrome/answer/114662?hl=en"
+    ],
+    "nearbyTopicsReviewed": [
+      "candy-ai-vs-crushon-ai",
+      "candy-ai-vs-dreamgf",
+      "candy-ai-vs-girlfriendgpt"
+    ]
+  },
+  "illustration": {
+    "alt": "Headphones, a muted speaker and a notification bell illustrate three separate ways a device can produce sound.",
+    "sha256": "ecd4bbe7cf092aac419149be03749e4aac0d1e2e49c4bb607450a1e18961b3af",
+    "path": "public/assets/editorial-candy-ai-mute-site-versus-notification.webp",
+    "review": "Visually inspected the final WebP on the numbered editorial proof sheet; alternative text describes the visible objects and action.",
+    "source": "C:\\Users\\zande\\.codex\\generated_images\\01a230bb-e188-7a61-8f40-3fb169231627\\exec-7d44f364-f78e-4428-b6c7-017cef715db8.png",
+    "checkedAt": "2026-12-01T09:27:52.196564+00:00"
+  },
+  "experienceClaims": "No account-level product test claimed."
+}
