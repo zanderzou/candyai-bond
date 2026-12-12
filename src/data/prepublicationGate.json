@@ -648,6 +648,73 @@
       ],
       "observations": [],
       "certificateDigest": "3c951629ff434498b052f58a9efcc1e75168b1a702b0aa9492fc5595ec139fb6"
+    },
+    "candy-studio-clip-check-caption-room": {
+      "schemaVersion": 1,
+      "domain": "candyai.bond",
+      "slug": "candy-studio-clip-check-caption-room",
+      "order": 14,
+      "releaseAt": "2027-01-14T16:17:12.000Z",
+      "activationAt": "2027-01-14T16:17:12.000Z",
+      "contentSha256": "143513ec1cd3b11022040092c5fdb4d0fb310b429860cddbb3534894d8c470b9",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-12T03:18:15.776Z",
+      "factsCheckedAt": "2026-12-12T03:18:15.776Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "Candy.ai Help Center: Build Your Video",
+          "url": "https://everai.zendesk.com/hc/en-us/articles/64285000268057-What-is-Build-Your-Video",
+          "checkedAt": "2026-12-12T03:11:57.124Z",
+          "supports": "Official context for making a video; cropping and accessibility advice apply to a separate permitted editing workflow.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/candy-studio-clip-check-caption-room.json",
+              "sha256": "2e053858647bbd82c3f0d2be6602d5c0e790ef84ce30417d032af0aee1fd26e1"
+            }
+          ]
+        },
+        {
+          "name": "Adobe Premiere: Set overlay settings",
+          "url": "https://helpx.adobe.com/premiere/desktop/get-started/source-and-program-monitor-adjustments/set-overlay-settings.html",
+          "checkedAt": "2026-12-12T03:11:57.124Z",
+          "supports": "Title-safe guides model an inset that can help protect text from clipping.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/candy-studio-clip-check-caption-room.json",
+              "sha256": "2e053858647bbd82c3f0d2be6602d5c0e790ef84ce30417d032af0aee1fd26e1"
+            }
+          ]
+        },
+        {
+          "name": "W3C WAI: Captions/Subtitles",
+          "url": "https://www.w3.org/WAI/media/av/captions/",
+          "checkedAt": "2026-12-12T03:11:57.124Z",
+          "supports": "Captions convey dialogue and important audio information.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/candy-studio-clip-check-caption-room.json",
+              "sha256": "2e053858647bbd82c3f0d2be6602d5c0e790ef84ce30417d032af0aee1fd26e1"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "125774dbe077c2d6574f1e94ac7a29aef27227227a6d26d1356cd27ac2406444"
     }
   },
   "activationReceipts": {

@@ -345,6 +345,35 @@
           "https://support.google.com/chrome/answer/114662?hl=en"
         ]
       ]
+    },
+    {
+      "order": 14,
+      "slug": "candy-studio-clip-check-caption-room",
+      "title": "Check Caption Room Before Cropping a Candy Studio Clip",
+      "readerQuestion": "How can I crop a Candy Studio clip for phone viewing without hiding its action under captions or player controls?",
+      "releaseAt": "2027-01-14T16:17:12.000Z",
+      "notBefore": "2027-01-14T16:17:12.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-12",
+      "reviewedSha256": "143513ec1cd3b11022040092c5fdb4d0fb310b429860cddbb3534894d8c470b9",
+      "wordCount": 1048,
+      "editorialIntent": "Test the vertical crop on three representative frames, find a spot for captions, and verify that the text leaves the important action visible.",
+      "sources": [
+        [
+          "Candy.ai Help Center: Build Your Video",
+          "https://everai.zendesk.com/hc/en-us/articles/64285000268057-What-is-Build-Your-Video"
+        ],
+        [
+          "Adobe Premiere: Set overlay settings",
+          "https://helpx.adobe.com/premiere/desktop/get-started/source-and-program-monitor-adjustments/set-overlay-settings.html"
+        ],
+        [
+          "W3C WAI: Captions/Subtitles",
+          "https://www.w3.org/WAI/media/av/captions/"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

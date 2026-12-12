@@ -1,0 +1,52 @@
+{
+  "domain": "candyai.bond",
+  "slug": "candy-studio-clip-check-caption-room",
+  "reviewedAt": "2026-12-12T03:18:15.776Z",
+  "releaseAt": "2027-01-14T16:17:12.000Z",
+  "contentSha256": "143513ec1cd3b11022040092c5fdb4d0fb310b429860cddbb3534894d8c470b9",
+  "bodyWords": 1048,
+  "sources": [
+    {
+      "name": "Candy.ai Help Center: Build Your Video",
+      "url": "https://everai.zendesk.com/hc/en-us/articles/64285000268057-What-is-Build-Your-Video",
+      "checkedAt": "2026-12-12T03:11:57.124Z",
+      "supports": "Official context for making a video; cropping and accessibility advice apply to a separate permitted editing workflow."
+    },
+    {
+      "name": "Adobe Premiere: Set overlay settings",
+      "url": "https://helpx.adobe.com/premiere/desktop/get-started/source-and-program-monitor-adjustments/set-overlay-settings.html",
+      "checkedAt": "2026-12-12T03:11:57.124Z",
+      "supports": "Title-safe guides model an inset that can help protect text from clipping."
+    },
+    {
+      "name": "W3C WAI: Captions/Subtitles",
+      "url": "https://www.w3.org/WAI/media/av/captions/",
+      "checkedAt": "2026-12-12T03:11:57.124Z",
+      "supports": "Captions convey dialogue and important audio information."
+    }
+  ],
+  "editorialReview": {
+    "bodyWordCount": 1048,
+    "standard": "portfolio-basic-quality-20261027",
+    "scores": {
+      "intent": 4,
+      "facts": 4,
+      "independentValue": 4,
+      "image": 4,
+      "readability": 4,
+      "delivery": 4
+    },
+    "basis": "Original vertical-frame diagram and three-frame protocol distinguish crop, readable text area and temporary player controls.",
+    "exampleType": "Original illustrative example",
+    "productTestClaims": false,
+    "remainingChecks": "Native site integration, desktop/mobile rendering, and publication verification."
+  },
+  "readerTask": "How can I crop a Candy Studio clip for phone viewing without hiding its action under captions or player controls?",
+  "illustration": {
+    "path": "public/assets/editorial-candy-studio-clip-check-caption-room.webp",
+    "sha256": "1b8a26dbabd85dced82db87aa33973f7cacfc083a4d58aced25b26f4a3f156ab",
+    "alt": "A vertical video crop is compared with a caption area that clears the character’s hands and an interface area near the bottom.",
+    "originalSha256": "b7d4d25271141614d0e7fc0ec9941a837b83743d99bb10059c55c5daf30a3f11"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}
