@@ -374,6 +374,31 @@
           "https://www.w3.org/WAI/media/av/captions/"
         ]
       ]
+    },
+    {
+      "order": 15,
+      "slug": "plan-two-character-portrait-shared-task",
+      "title": "Plan a Two-Character Portrait Around a Shared Task",
+      "readerQuestion": "How can I describe two companions working together so the picture reads as a shared activity?",
+      "releaseAt": "2027-01-21T16:17:12.000Z",
+      "notBefore": "2027-01-21T16:17:12.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-19",
+      "reviewedSha256": "324ce6f44f56e7a56b9c6af2e3ebc3cf39f982588fde426048937d4d229bcb07",
+      "wordCount": 1059,
+      "editorialIntent": "Place two fictional adults at a potting bench and write a picture prompt that makes each person’s contribution easy to see.",
+      "sources": [
+        [
+          "Sentence Clarity - Purdue OWL® - Purdue University",
+          "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html"
+        ],
+        [
+          "How to Outline - Purdue OWL® - Purdue University",
+          "https://owl.purdue.edu/owl/general_writing/the_writing_process/developing_an_outline/how_to_outline.html"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

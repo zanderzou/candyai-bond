@@ -1,0 +1,35 @@
+{
+  "domain": "candyai.bond",
+  "slug": "plan-two-character-portrait-shared-task",
+  "reviewedAt": "2026-12-19T15:39:46.166Z",
+  "releaseAt": "2027-01-21T16:17:12.000Z",
+  "contentSha256": "324ce6f44f56e7a56b9c6af2e3ebc3cf39f982588fde426048937d4d229bcb07",
+  "bodyWords": 1059,
+  "sources": [
+    {
+      "name": "Sentence Clarity - Purdue OWL® - Purdue University",
+      "url": "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html",
+      "checkedAt": "2026-12-19T15:14:52.917Z",
+      "supports": "Using active voice and clear pronoun references."
+    },
+    {
+      "name": "How to Outline - Purdue OWL® - Purdue University",
+      "url": "https://owl.purdue.edu/owl/general_writing/the_writing_process/developing_an_outline/how_to_outline.html",
+      "checkedAt": "2026-12-19T15:14:52.890Z",
+      "supports": "Organizing a set of related actions for a specific purpose."
+    }
+  ],
+  "editorialReview": {
+    "standard": "portfolio-basic-quality-20261027",
+    "notes": "Original potting bench design checks hand positions and task ownership against a written scene. No generated media or platform performance claimed.",
+    "wordCount": 1059
+  },
+  "readerTask": "How can I describe two companions working together so the picture reads as a shared activity?",
+  "illustration": {
+    "path": "public/assets/editorial-plan-two-character-portrait-shared-task.webp",
+    "sha256": "dbe5a0c5f6370969ef3f52d449ea1bcda0e8b3e5cc1d24739b947d395aba452e",
+    "alt": "The pot links two distinct actions while a spare tool waits at one side.",
+    "originalSha256": "75c7be5c64b6348eb4d385d8619c2528affd3ce59dc48ccd7c4bd604ba072a03"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}

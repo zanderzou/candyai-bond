@@ -715,6 +715,60 @@
       ],
       "observations": [],
       "certificateDigest": "125774dbe077c2d6574f1e94ac7a29aef27227227a6d26d1356cd27ac2406444"
+    },
+    "plan-two-character-portrait-shared-task": {
+      "schemaVersion": 1,
+      "domain": "candyai.bond",
+      "slug": "plan-two-character-portrait-shared-task",
+      "order": 15,
+      "releaseAt": "2027-01-21T16:17:12.000Z",
+      "activationAt": "2027-01-21T16:17:12.000Z",
+      "contentSha256": "324ce6f44f56e7a56b9c6af2e3ebc3cf39f982588fde426048937d4d229bcb07",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-19T15:39:46.166Z",
+      "factsCheckedAt": "2026-12-19T15:39:46.166Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "Sentence Clarity - Purdue OWL® - Purdue University",
+          "url": "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html",
+          "checkedAt": "2026-12-19T15:14:52.917Z",
+          "supports": "Using active voice and clear pronoun references.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261219-weekly-guide/plan-two-character-portrait-shared-task.json",
+              "sha256": "e01d4e95ae74a180b4ecaa3c94114128132f3235efbc39bc7bfdb09eba7de935"
+            }
+          ]
+        },
+        {
+          "name": "How to Outline - Purdue OWL® - Purdue University",
+          "url": "https://owl.purdue.edu/owl/general_writing/the_writing_process/developing_an_outline/how_to_outline.html",
+          "checkedAt": "2026-12-19T15:14:52.890Z",
+          "supports": "Organizing a set of related actions for a specific purpose.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261219-weekly-guide/plan-two-character-portrait-shared-task.json",
+              "sha256": "e01d4e95ae74a180b4ecaa3c94114128132f3235efbc39bc7bfdb09eba7de935"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "ce96c080b074291c7f4efdd459c969e1a56e7d011585d751a6b74fdd48a239af"
     }
   },
   "activationReceipts": {
